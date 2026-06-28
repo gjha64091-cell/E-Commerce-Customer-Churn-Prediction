@@ -34,6 +34,8 @@ Total Orders
 Average Order Value
 Churn Customers
 
+![Dashboard Preview](dashboard.png)
+
 Python Script Flow : 
 Import Libraries
       │
